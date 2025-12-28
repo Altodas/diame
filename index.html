@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NAL Learning Platform — NCI Trading Framework</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <header class="hero">
+        <nav class="nav">
+          <div class="logo">NAL</div>
+          <div class="nav-links">
+            <a href="#framework">Framework</a>
+            <a href="#levels">Levels</a>
+            <a href="#playbooks">Playbooks</a>
+            <a href="#data">Live Data</a>
+          </div>
+          <button class="ghost-button">Start Learning</button>
+        </nav>
+
+        <div class="hero-content">
+          <div>
+            <p class="eyebrow">NCI Action Ladder</p>
+            <h1>Learn the framework step by step with clean visuals & real market data.</h1>
+            <p class="hero-subtitle">
+              A polished learning platform that breaks the NCI trading system into guided stages,
+              shows chart examples, and connects to live data for realistic practice.
+            </p>
+            <div class="hero-actions">
+              <button class="primary-button">Begin the Ladder</button>
+              <button class="secondary-button">View Learning Map</button>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h3>Today’s Focus</h3>
+            <p class="muted">TREND → ZONE → MOMENTUM → CONFIRMATION</p>
+            <div class="mini-grid">
+              <div>
+                <span class="label">Structure</span>
+                <span class="value">HH/HL vs LH/LL</span>
+              </div>
+              <div>
+                <span class="label">Key Level</span>
+                <span class="value">Single active KL</span>
+              </div>
+              <div>
+                <span class="label">Risk</span>
+                <span class="value">1% per trade</span>
+              </div>
+              <div>
+                <span class="label">Reward</span>
+                <span class="value">RR ≥ 2.5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section id="framework" class="section">
+          <div class="section-header">
+            <h2>NCI Cornerstones</h2>
+            <p class="muted">Memorize the language. Train the eye. Build intuition with examples.</p>
+          </div>
+          <div class="grid three">
+            <article class="card">
+              <h3>Market Structure</h3>
+              <p>
+                Define the trend using HH/HL (uptrend) or LH/LL (downtrend). Ignore internal noise
+                and stay with the main structure.
+              </p>
+              <ul>
+                <li>Practice: identify swing highs/lows on clean charts.</li>
+                <li>Outcome: instantly label trend direction.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Key Level (KL)</h3>
+              <p>
+                The active KL anchors the trend. Up-KL is the low that creates the highest high.
+                Down-KL is the high that creates the lowest low.
+              </p>
+              <ul>
+                <li>Practice: draw only one KL per trend.</li>
+                <li>Outcome: know when the trend is truly broken.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Candlestick Power</h3>
+              <p>
+                Focus on pressure, not patterns. Read Marubozu (drive), Pinbar (rejection), Doji
+                (indecision).
+              </p>
+              <ul>
+                <li>Practice: spot 3 candle types at a glance.</li>
+                <li>Outcome: link candle pressure to order flow.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="levels" class="section">
+          <div class="section-header">
+            <h2>Level-by-Level Action Ladder</h2>
+            <p class="muted">Each level comes with a focus, checklist, and live chart overlay.</p>
+          </div>
+          <div class="ladder">
+            <div class="ladder-step">
+              <div class="badge">Level 1</div>
+              <div>
+                <h3>System — Codify the Process & Risk</h3>
+                <p>
+                  Follow the fixed sequence (Trend → Zone → Momentum → Confirmation). Validate
+                  breakouts with Marubozu standards and pre-calc RR and SL.
+                </p>
+                <div class="tags">
+                  <span>Checklist-first</span>
+                  <span>Risk 1%</span>
+                  <span>Breakout validation</span>
+                </div>
+              </div>
+            </div>
+            <div class="ladder-step">
+              <div class="badge">Level 2</div>
+              <div>
+                <h3>Output — Execute the Strategies</h3>
+                <p>
+                  Integrate POI zones, BRT, and the LSR/NCFP/AEMR playbook. Use ADR%, VWAP distance,
+                  and CVD for confirmation.
+                </p>
+                <div class="tags">
+                  <span>POI mapping</span>
+                  <span>Timing windows</span>
+                  <span>Order flow</span>
+                </div>
+              </div>
+            </div>
+            <div class="ladder-step">
+              <div class="badge">Level 3</div>
+              <div>
+                <h3>Feedback — Build Consistency</h3>
+                <p>
+                  SOPs, PDCA journaling, 70/20/10 learning balance, and strict risk adjustment
+                  protocols.
+                </p>
+                <div class="tags">
+                  <span>Journaling</span>
+                  <span>PDCA review</span>
+                  <span>Range discipline</span>
+                </div>
+              </div>
+            </div>
+            <div class="ladder-step">
+              <div class="badge">Level 4</div>
+              <div>
+                <h3>Optimization — Scale with Control</h3>
+                <p>
+                  Multi-asset flow, HTF cycle awareness, T/2 confirmation, and 5M KL trailing.
+                </p>
+                <div class="tags">
+                  <span>HTF guardrails</span>
+                  <span>Tri-market flow</span>
+                  <span>Trailing SL</span>
+                </div>
+              </div>
+            </div>
+            <div class="ladder-step">
+              <div class="badge">Level 5</div>
+              <div>
+                <h3>Mastery — Identity-Level Execution</h3>
+                <p>
+                  Zero ego, patient waiting, and unshakable alignment with the story: Price = Data +
+                  Psychology + Math.
+                </p>
+                <div class="tags">
+                  <span>Discipline</span>
+                  <span>Emotional control</span>
+                  <span>Longevity</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="playbooks" class="section split">
+          <div>
+            <h2>3 Modes Playbook</h2>
+            <p class="muted">
+              Align with institutional intent by session: Trap (LSR), Push (NCFP), Fade (AEMR).
+            </p>
+            <div class="playbook">
+              <div class="play-card">
+                <h3>LSR — London Trap</h3>
+                <p>
+                  Watch the sweep, wait for displacement back into range, and enter on FVG/OB
+                  pullback.
+                </p>
+                <ul>
+                  <li>ADR &lt; 130%</li>
+                  <li>ChoCH + displacement</li>
+                  <li>Target VWAP / range edge</li>
+                </ul>
+              </div>
+              <div class="play-card">
+                <h3>NCFP — NY Continuation</h3>
+                <p>
+                  Ride the established bias. Enter on the FVG refuel in the 61.8–78.6% zone.
+                </p>
+                <ul>
+                  <li>ADR &lt; 100%</li>
+                  <li>HTF bias aligned</li>
+                  <li>Target fib extensions</li>
+                </ul>
+              </div>
+              <div class="play-card">
+                <h3>AEMR — Evening Fade</h3>
+                <p>
+                  Fade exhaustion after &gt;130% ADR. Trade the reversal FVG with half-risk.
+                </p>
+                <ul>
+                  <li>VWAP distance &gt; 1.5× ATR</li>
+                  <li>Failure to follow through</li>
+                  <li>Target mean reversion</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <aside class="card checklist">
+            <h3>Morning Playbook</h3>
+            <ol>
+              <li>Confirm HTF structure (BOS/ChoCH).</li>
+              <li>Check ADR % and VWAP distance.</li>
+              <li>Map FVGs, OBs, liquidity pools.</li>
+              <li>Define entry trigger + execution TF.</li>
+              <li>Set SL with ATR buffer + RR ≥ 2.5.</li>
+              <li>Log bias, emotions, and max trades.</li>
+            </ol>
+            <div class="note">Think like a pilot: pre-flight checks before every session.</div>
+          </aside>
+        </section>
+
+        <section id="data" class="section">
+          <div class="section-header">
+            <h2>Live Market Visualization</h2>
+            <p class="muted">
+              Explore the framework on real candles. Switch symbols, mark KLs, and annotate zones.
+            </p>
+          </div>
+          <div class="data-panel">
+            <div class="controls">
+              <div>
+                <label for="symbol">Symbol</label>
+                <select id="symbol">
+                  <option value="BTCUSDT">BTC / USDT</option>
+                  <option value="ETHUSDT">ETH / USDT</option>
+                  <option value="SOLUSDT">SOL / USDT</option>
+                </select>
+              </div>
+              <div>
+                <label for="interval">Timeframe</label>
+                <select id="interval">
+                  <option value="1h">1H</option>
+                  <option value="15m">15M</option>
+                  <option value="5m">5M</option>
+                </select>
+              </div>
+              <div class="status" id="status">Loading live candles…</div>
+              <button id="reset" class="ghost-button">Reset Annotations</button>
+            </div>
+            <div id="chart" class="chart"></div>
+            <div class="legend">
+              <div><span class="dot kl"></span>Active Key Level</div>
+              <div><span class="dot poi"></span>POI Zone</div>
+              <div><span class="dot vwap"></span>VWAP Anchor</div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <h3>Build mastery with structure.</h3>
+          <p class="muted">Practice daily. Log everything. Protect capital first.</p>
+        </div>
+        <button class="primary-button">Start the Daily Journal</button>
+      </footer>
+    </div>
+
+    <script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
